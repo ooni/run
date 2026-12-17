@@ -37,7 +37,7 @@
   "LinkView.Error.ServerError": "Что-то пошло не так.",
   "TestListForm.Validation.Required": "Необходимое поле",
   "TestListForm.Validation.Min2": "Должно быть как минимум два символа. ",
-  "TestListForm.Validation.Max50": "Должно быть меньше 50 символов.",
+  "TestListForm.Validation.MaxLength": "Должно быть меньше {max} символов.",
   "TestListForm.Validation.FutureDate": "Дата окончания действия ссылки должна быть в будущем.",
   "TestListForm.Validation.Min1Url": "Необходимо добавить как минимум одну ссылку.",
   "TestListForm.MigrationModalLink": "У вас есть старые OONI Run v1 ссылки? Нажмите сюда, чтобы добавить сайты из таких ссылок. ",

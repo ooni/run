@@ -56,10 +56,12 @@ export type TestList = {
   nettests: Nettest[]
 }
 
+export const MAX_TEXT_LENGTH = 80
+
 const minmaxIntlValidation = Yup.string()
   .required('TestListForm.Validation.Required')
   .min(2, 'TestListForm.Validation.Min2')
-  .max(50, 'TestListForm.Validation.Max50')
+  .max(MAX_TEXT_LENGTH, 'TestListForm.Validation.MaxLength')
 const minIntlValidation = Yup.string()
   .required('TestListForm.Validation.Required')
   .min(2, 'TestListForm.Validation.Min2')
@@ -242,7 +244,10 @@ const TestListForm = ({
                       placeholder=""
                       error={
                         !!fieldState?.error?.message &&
-                        intl.formatMessage({ id: fieldState?.error?.message })
+                        intl.formatMessage(
+                          { id: fieldState?.error?.message },
+                          { max: MAX_TEXT_LENGTH },
+                        )
                       }
                     />
                   )}
@@ -260,7 +265,10 @@ const TestListForm = ({
                       placeholder=""
                       error={
                         !!fieldState?.error?.message &&
-                        intl.formatMessage({ id: fieldState?.error?.message })
+                        intl.formatMessage(
+                          { id: fieldState?.error?.message },
+                          { max: MAX_TEXT_LENGTH },
+                        )
                       }
                     />
                   )}

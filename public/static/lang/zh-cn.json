@@ -37,7 +37,7 @@
   "LinkView.Error.ServerError": "出错了。",
   "TestListForm.Validation.Required": "必需字段",
   "TestListForm.Validation.Min2": "不可少于 2 个字符。",
-  "TestListForm.Validation.Max50": "不可多于 50 个字符。",
+  "TestListForm.Validation.MaxLength": "不可多于 {max} 个字符。",
   "TestListForm.Validation.FutureDate": "到期日期应是未来时间。",
   "TestListForm.Validation.Min1Url": "至少需要 1 个网址。",
   "TestListForm.MigrationModalLink": "是否使用旧的 OONI Run v1 链接？请点击此处从这类链接添加网址。",

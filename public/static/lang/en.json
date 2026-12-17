@@ -37,7 +37,7 @@
   "LinkView.Error.ServerError": "Something went wrong.",
   "TestListForm.Validation.Required": "Required field",
   "TestListForm.Validation.Min2": "Must be at least 2 characters.",
-  "TestListForm.Validation.Max50": "Should be shorter than 50 characters.",
+  "TestListForm.Validation.MaxLength": "Should be shorter than {max} characters.",
   "TestListForm.Validation.FutureDate": "The expiration date should be in the future.",
   "TestListForm.Validation.Min1Url": "At least 1 URL is required.",
   "TestListForm.MigrationModalLink": "Do you have old OONI Run v1 links? Click here to add URLs from such links.",
