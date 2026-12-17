@@ -37,7 +37,7 @@
   "LinkView.Error.ServerError": "لقد حدث خطأ.",
   "TestListForm.Validation.Required": "حقل ضروري",
   "TestListForm.Validation.Min2": "يجب أن يكون حرفين على الأقل",
-  "TestListForm.Validation.Max50": "يفضل أن يكون أفل من 50 حرفا.",
+  "TestListForm.Validation.MaxLength": "يفضل أن يكون أفل من {max} حرفا.",
   "TestListForm.Validation.FutureDate": "يجب أن يكون تاريخ الانتهاء في المستقبل.",
   "TestListForm.Validation.Min1Url": "يلزم وجود رابط واحد على الأقل.",
   "TestListForm.MigrationModalLink": "هل لديك روابط OONI Run قديمة من الإصدار الأول؟ اضغط هنا لإضافة المواقع من هذه الروابط.",

@@ -37,7 +37,7 @@
   "LinkView.Error.ServerError": "Ada yang salah.",
   "TestListForm.Validation.Required": "Bidang yang wajib diisi",
   "TestListForm.Validation.Min2": "Harus minimal 2 karakter.",
-  "TestListForm.Validation.Max50": "Harus lebih pendek dari 50 karakter.",
+  "TestListForm.Validation.MaxLength": "Harus lebih pendek dari {max} karakter.",
   "TestListForm.Validation.FutureDate": "Tanggal kedaluwarsa harus di masa mendatang.",
   "TestListForm.Validation.Min1Url": "Setidaknya diperlukan 1 URL.",
   "TestListForm.MigrationModalLink": "Apakah Anda memiliki tautan OONI Run v1 yang lama? Klik di sini untuk menambahkan URL dari tautan tersebut.",

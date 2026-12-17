@@ -37,7 +37,7 @@
   "LinkView.Error.ServerError": "Etwas ist schief gegangen.",
   "TestListForm.Validation.Required": "Pflichtfeld",
   "TestListForm.Validation.Min2": "Muss mindestens 2 Zeichen lang sein.",
-  "TestListForm.Validation.Max50": "Sollte kürzer als 50 Zeichen sein.",
+  "TestListForm.Validation.MaxLength": "Sollte kürzer als {max} Zeichen sein.",
   "TestListForm.Validation.FutureDate": "Das Verfallsdatum sollte in der Zukunft liegen.",
   "TestListForm.Validation.Min1Url": "Mindestens 1 URL ist erforderlich.",
   "TestListForm.MigrationModalLink": "Hast du alte OONI Run v1 Links? Klicke hier, um URLs von solchen Links hinzuzufügen.",

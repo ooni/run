@@ -37,7 +37,7 @@
   "LinkView.Error.ServerError": "Algo salió mal.",
   "TestListForm.Validation.Required": "Campo obligatorio",
   "TestListForm.Validation.Min2": "Debe tener al menos 2 caracteres.",
-  "TestListForm.Validation.Max50": "Debe tener menos de 50 caracteres.",
+  "TestListForm.Validation.MaxLength": "Debe tener menos de {max} caracteres.",
   "TestListForm.Validation.FutureDate": "La fecha de vencimiento debe ser en el futuro.",
   "TestListForm.Validation.Min1Url": "Se requiere al menos 1 URL.",
   "TestListForm.MigrationModalLink": "¿Tienes enlaces antiguos de OONI Run v1? Haz clic aquí para agregar las URL de dichos enlaces.",

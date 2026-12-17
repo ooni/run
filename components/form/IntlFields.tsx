@@ -3,7 +3,7 @@ import { Controller, useFieldArray, useFormContext } from 'react-hook-form'
 import { FaRegTrashCan } from 'react-icons/fa6'
 import { useIntl } from 'react-intl'
 import supportedLanguages from '../../utils/supportedLanguages'
-import type { FieldsPropTypes } from './TestListForm'
+import { type FieldsPropTypes, MAX_TEXT_LENGTH } from './TestListForm'
 
 const langOptions = supportedLanguages.map((lang) => ({
   key: lang,
@@ -73,7 +73,10 @@ const IntlFields = ({ name, inputType = 'text' }: FieldsPropTypes & { inputType?
                       {...field}
                       error={
                       !!fieldState?.error?.message &&
-                      intl.formatMessage({ id: fieldState?.error?.message })
+                      intl.formatMessage(
+                        { id: fieldState?.error?.message },
+                        { max: MAX_TEXT_LENGTH },
+                      )
                       }
                     />
                     )

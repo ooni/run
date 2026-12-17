@@ -37,7 +37,7 @@
   "LinkView.Error.ServerError": "មានអ្វីមួយខុសប្រក្រតី។",
   "TestListForm.Validation.Required": "ចំនុចត្រូវការ",
   "TestListForm.Validation.Min2": "យ៉ាងហោចណាស់​ 2 តួរ",
-  "TestListForm.Validation.Max50": "គួរតែខ្លីជាង 50 តួរ",
+  "TestListForm.Validation.MaxLength": "គួរតែខ្លីជាង {max} តួរ",
   "TestListForm.Validation.FutureDate": "កាលបរិច្ឆេទផុតកំណត់គួរតែនៅអនាគត។",
   "TestListForm.Validation.Min1Url": "យ៉ាងហោចណាស់ត្រូវមាន URL 1",
   "TestListForm.MigrationModalLink": "តើអ្នកមានតំណរភ្ជាប់ចាស់របស់ OONI Run ជំនាន់ទី1ទេ? ចុចទីនេះដើម្បីបន្ថែម URLs ពីតំណរភ្ជាប់ចាស់។",
