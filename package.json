@@ -31,7 +31,7 @@
   "devDependencies": {
     "@biomejs/biome": "^1.6.4",
     "@formatjs/cli": "^6.2.7",
-    "@playwright/test": "^1.42.1",
+    "@playwright/test": "^1.66.0",
     "@svgr/webpack": "^8.1.0",
     "@types/cookie": "^0.6.0",
     "@types/node": "^20.11.25",
